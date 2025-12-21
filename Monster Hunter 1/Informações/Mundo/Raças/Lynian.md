@@ -1,0 +1,2 @@
+
+Lynians (獣人族, "beast people tribe") are a sapient race consisting of at least two distinct sub-races: Some lynians are covered in fur, with two pointed ears at the top of their heads, short bushy tails and clawed paws instead of hands. The furry lynian sub-race includes Felynes and Wudwuds. The other kind of lynian more closely resembles short humans, lacking fur and a tail, but are distinguished by their habit of concealing their faces with ornate masks and performing ritual dances. These lynians are called by many different names, such as Shakalaka, Gajalaka or Boaboa.
